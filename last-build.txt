@@ -1,1 +1,1 @@
-v0.107.80v1nohubacramd64latest
+v1.0.0v1nohubacramd64latest
